@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="calculator-container">
+        <h1>Perimeter Calculator</h1>
+    
+        <div class="input-group">
+            <label for="shapeSelect">Select Shape:</label>
+            <select id="shapeSelect">
+                <option value="rectangle">Rectangle</option>
+                <option value="square">Square</option>
+                <option value="circle">Circle</option>
+                <option value="triangle">Equilateral Triangle</option>
+            </select>
+        </div>
+    
+        <div id="inputFields">
+            <!-- Input fields will be dynamically loaded here by JavaScript -->
+        </div>
+    
+        <button id="calculateBtn">Calculate Perimeter</button>
+    
+        <div id="result">
+            <h2>Result:</h2>
+            <p id="perimeterResult"></p>
+        </div>
+    </div>
+   <script src="activity1.js"></script>
+</body>
+</html>
